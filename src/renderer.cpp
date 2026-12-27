@@ -1,0 +1,5 @@
+#include "renderer_part01.inc"
+#include "renderer_part02.inc"
+#include "renderer_part03.inc"
+#include "renderer_part04.inc"
+#include "renderer_part05.inc"
