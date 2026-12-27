@@ -3,6 +3,10 @@
 PlayStation Vita向けのネイティブホームブリューアプリです。  
 AppleのLiquid Glassおよび [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) の光学シェーダー設計を参考に、**vitaGL + GLSL** でリアルタイムの屈折・凸レンズ拡大・ぼかし・色収差・反射・弾力スプリングアニメーションを960×544で実装しました。
 
+> **ソースツリーの状態について**  
+> このリポジトリへのソース移行は現在未完了です。元のソースZIPに含まれる `src/renderer.cpp`、`src/shaders.h`、`sce_sys/livearea/contents/` の画像・XMLなどがまだ追加されていません。これらが追加されるまでは、このリポジトリをクローンしただけではビルドできません。
+
+
 ---
 
 ## 重要な前提条件（実機）
