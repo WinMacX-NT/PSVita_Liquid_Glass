@@ -3,16 +3,20 @@ Vita Liquid Glass — Third-Party Licenses & Notices
 
 1. bilalgursen/liquid-glass (Shader & optical math reference)
    URL: https://github.com/bilalgursen/liquid-glass
-   License: MIT License (see LICENSE_liquid-glass_MIT.txt)
+   License: MIT License. A copy is provided in LICENSE_liquid-glass_MIT.txt.
 
 2. Rinnegatamante/vitaGL
    URL: https://github.com/Rinnegatamante/vitaGL
-   License: GNU Lesser General Public License v3.0 (see LICENSE_vitaGL_LGPLv3.txt, LICENSE_vitaGL_GPLv3.txt)
+   License: GNU Lesser General Public License v3.0 (LGPL-3.0).
+   License text: https://www.gnu.org/licenses/lgpl-3.0.html
+   The LGPL-3.0 text incorporates the GNU GPL v3 terms:
+   https://www.gnu.org/licenses/gpl-3.0.html
 
 3. VitaSDK (toolchain, stubs, CMake integration)
    URL: https://vitasdk.org/
-   Packages installed via vdpm: vitasdk-core 2026.08.1-1, vitaGL 0.0.0.r1574.ga226645-1,
-   vitaShaRK 1.7-1, SceShaccCgExt 1.0.1-2, libmathneon 0.0.0.r11.g0faab81-1, taihen 0.11-1
+   Packages used by the supplied build environment include vitasdk-core,
+   vitaGL, vitaShaRK, SceShaccCgExt, libmathneon, and taihen.
+   Refer to each package's own license and notices for its applicable terms.
 
-Note: Proprietary PlayStation Vita runtime file `libshacccg.suprx` is NOT distributed
-with this software and must be extracted from the user's own console.
+Note: The proprietary PlayStation Vita runtime file `libshacccg.suprx` is NOT
+distributed with this software. It must be extracted from the user's own console.
