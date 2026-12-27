@@ -130,3 +130,11 @@ cmake --build build -j4
 - **vitaGL** (`Rinnegatamante/vitaGL`) — LGPL-3.0
 - **vitaShaRK / SceShaccCgExt / libmathneon / taiHEN**
 - **Liquid Glass UI** (`bilalgursen/liquid-glass`, シェーダー設計参考) — MIT License
+---
+
+## 開発者・開発ツール
+
+- **Developer / Maintainer:** [WinMacX-NT](https://github.com/WinMacX-NT)
+- **AI-assisted development tool:** [Google Antigravity](https://antigravity.google/)
+
+本プロジェクトは Google Antigravity を開発支援ツールとして使用して制作しました。設計・実装・ビルド手順の作成やコードの編集にAI支援を活用しています。
