@@ -16,6 +16,13 @@ AppleのLiquid Glassおよび [bilalgursen/liquid-glass](https://github.com/bila
 
 ---
 
+## ダウンロード
+
+インストール用の `VitaLiquidGlass.vpk` は [GitHub Releases](https://github.com/WinMacX-NT/PSVita_Liquid_Glass/releases) からダウンロードしてください。  
+リリースにVPKが添付されていない場合は、まだビルド済み配布ファイルが公開されていません。
+
+---
+
 ## インストール方法
 
 1. PS Vitaに HENkaku / Ensō および VitaShell を導入済みであることを確認します。
